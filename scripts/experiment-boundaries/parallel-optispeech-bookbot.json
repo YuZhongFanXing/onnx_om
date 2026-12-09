@@ -1,0 +1,61 @@
+{
+  "source_sha256": "d78285283fbfa11cd207a395be5143110965df582341e73966e9db265b1659a5",
+  "components": [
+    {
+      "id": "text_and_duration",
+      "group": "text-encoder",
+      "inputs": ["x", "x_lengths", "scales"],
+      "outputs": ["/Mul_4_output_0", "/Where_output_0"],
+      "boundary_shapes": [
+        "/Mul_4_output_0:float32:1,128,256",
+        "/Where_output_0:int64:1,128"
+      ],
+      "input_shape": "x:1,128;x_lengths:1;scales:3",
+      "token_input": "x",
+      "primary_output": "/Mul_4_output_0",
+      "allow_unproven_shapes": true
+    },
+    {
+      "id": "acoustic_decoder",
+      "group": "parallel-acoustic",
+      "inputs": ["/feature_upsampler/MatMul_output_0", "/decoder/Sub_output_0"],
+      "outputs": ["/Transpose_2_output_0"],
+      "boundary_shapes": [
+        "/feature_upsampler/MatMul_output_0:float32:1,128,256",
+        "/decoder/Sub_output_0:float32:1,1,128",
+        "/Transpose_2_output_0:float32:1,256,128"
+      ],
+      "input_shape": "/feature_upsampler/MatMul_output_0:1,128,256;/decoder/Sub_output_0:1,1,128",
+      "feature_input": "/feature_upsampler/MatMul_output_0",
+      "primary_output": "/Transpose_2_output_0",
+      "allow_unproven_shapes": true
+    },
+    {
+      "id": "wave_generator",
+      "group": "hifigan",
+      "inputs": ["/Transpose_2_output_0", "/decoder/Sub_output_0"],
+      "outputs": ["wav"],
+      "boundary_shapes": [
+        "/Transpose_2_output_0:float32:1,256,128",
+        "/decoder/Sub_output_0:float32:1,1,128"
+      ],
+      "input_shape": "/Transpose_2_output_0:1,256,128;/decoder/Sub_output_0:1,1,128",
+      "feature_input": "/Transpose_2_output_0",
+      "primary_output": "wav",
+      "allow_unproven_shapes": true
+    }
+  ],
+  "host_node_indices": [49],
+  "host_stages": [
+    {
+      "reason": "length_regulation",
+      "ranges": [[362, 449]],
+      "review": "Duration alignment and feature expansion; floating constants consumed here are scalars only."
+    },
+    {
+      "reason": "postprocess",
+      "ranges": [[451, 455], [857, 858], [860, 861]],
+      "review": "Frame mask, waveform length and duration output bookkeeping after the neural components."
+    }
+  ]
+}

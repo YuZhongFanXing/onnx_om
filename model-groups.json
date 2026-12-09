@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "profiles": [
+    {
+      "group": "matcha-estimator",
+      "reference": "matcha-acoustic-split-ascend310b1/estimator_96_opt.onnx",
+      "runtime_boundary": "Prepared estimator only; text frontend, prefix, noise and Euler scheduling remain on CPU",
+      "input_shape": "mu:1,80,96;mask:1,1,96;state:1,80,96;time_embedding:1,160",
+      "required_metadata": {},
+      "feature_input": "state",
+      "primary_output": "velocity",
+      "graph_signature": "9f216b7ff5b3c8d2b8eed72671183e97e9f708dcb9ae67f5d3a2be21486f1787",
+      "reference_sha256": "fb84abbc75f5f9731be3926952941afd957689f69c882514c1e80311929d6cd6"
+    },
+    {
+      "group": "matcha-estimator",
+      "reference": "matcha-acoustic-split-ascend310b1/estimator_bucket_512_opt.onnx",
+      "runtime_boundary": "Prepared estimator only; text frontend, prefix, noise and Euler scheduling remain on CPU",
+      "input_shape": "mu:1,80,512;mask:1,1,512;state:1,80,512;time_embedding:1,160;extent:1,1,512",
+      "required_metadata": {},
+      "feature_input": "state",
+      "primary_output": "velocity",
+      "graph_signature": "4cb3270b35e8abf76d0722ff1b0af86d7f1069b01f1555ce34e4424c522782bc",
+      "reference_sha256": "88d7051d8f9aa49a921c077990a24b0531d3b5fb2d16192786d7b7f91a26e9a2"
+    },
+    {
+      "group": "matcha-estimator",
+      "reference": "matcha-acoustic-split-ascend310b1/estimator_bucket_1024_opt.onnx",
+      "runtime_boundary": "Prepared estimator only; text frontend, prefix, noise and Euler scheduling remain on CPU",
+      "input_shape": "mu:1,80,1024;mask:1,1,1024;state:1,80,1024;time_embedding:1,160;extent:1,1,1024",
+      "required_metadata": {},
+      "feature_input": "state",
+      "primary_output": "velocity",
+      "graph_signature": "d0f58d89861eea97a8babddc826e5d5b1538d80211156e32749937548e6277b2",
+      "reference_sha256": "59f4a1e177f2eee0b083bc0a8b10ff2f9a79087d840de2ca7800b2bb39edc377"
+    },
+    {
+      "group": "vocos",
+      "reference": "vocos/vocos-16khz-univ.onnx",
+      "input_shape": "mels:1,80,256",
+      "runtime_boundary": "16 kHz mag/x/y network only; inverse STFT and chunk assembly remain on CPU",
+      "required_metadata": {
+        "sample_rate": "16000"
+      },
+      "feature_input": "mels",
+      "primary_output": "mag",
+      "graph_signature": "881f37ac44f617db2ab31715d768d27f153ec639fe05c5cba712c1633f91f83b",
+      "reference_sha256": "b599142a1fb8ff03de3e84ac35ff537c619e56f4267a6fe894851a42844acf9e"
+    }
+  ]
+}

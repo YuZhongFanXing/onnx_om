@@ -1,0 +1,692 @@
+{
+  "generated_from": [
+    "export_contract.py",
+    "group_policies.py"
+  ],
+  "regenerate": "\"$ONNX_PYTHON\" scripts/generate_export_contracts.py",
+  "check": "\"$ONNX_PYTHON\" scripts/generate_export_contracts.py --check",
+  "contracts": {
+    "ctc": {
+      "group": "ctc",
+      "definition": {
+        "graph": {
+          "id": "speech-components/1",
+          "batch_size": 1,
+          "tensor_types": [
+            "BOOL",
+            "FLOAT",
+            "FLOAT16",
+            "INT32",
+            "INT64"
+          ],
+          "internal_tensor_types": [
+            "BOOL",
+            "FLOAT",
+            "FLOAT16",
+            "INT32",
+            "INT64",
+            "UINT8"
+          ],
+          "operator_domains": [
+            "",
+            "ai.onnx"
+          ],
+          "onnx_compatibility": "Model must pass the selected ONNX installation's schema and IR checks",
+          "local_functions": "Inline standard bodies before graph validation",
+          "dead_nodes": "Remove nodes unreachable from graph outputs; preserve the input interface",
+          "control_flow": "Excluded",
+          "random_sampling": "External inputs only; Dropout must have a proven inference mode",
+          "quantization": "Excluded from generic components; SenseVoice has a separate adapter",
+          "input_shapes": "Complete positive fixed dimensions; scalar inputs remain scalar",
+          "initializers": "Frozen weights/constants; initializer-backed inputs must not be overridden",
+          "intermediate_shapes": "Every live tensor must have an inferred fixed shape and supported type",
+          "output_shapes": "Reinfer from inputs and operations; positive fixed dimensions required",
+          "shape_folding": {
+            "sources": "Immutable integer constants and inferred tensor dimensions only",
+            "operators": [
+              "Abs",
+              "Add",
+              "Cast",
+              "Concat",
+              "Constant",
+              "Div",
+              "Equal",
+              "Gather",
+              "Greater",
+              "Identity",
+              "Less",
+              "Max",
+              "Min",
+              "Mod",
+              "Mul",
+              "Neg",
+              "Range",
+              "Reshape",
+              "Shape",
+              "Size",
+              "Slice",
+              "Squeeze",
+              "Sub",
+              "Unsqueeze",
+              "Where"
+            ],
+            "max_expression_elements": 4096,
+            "external_constants": "Load bounded integer/bool shape constants before inference",
+            "iteration": "Infer and fold until no additional expression can be folded"
+          },
+          "source_assets": "Fingerprint all source assets and recheck before and after preparation",
+          "compiler_support": "Outside this export contract; ATC and device validation are separate"
+        },
+        "component": {
+          "input_kind": "features",
+          "output_ranks": [
+            3
+          ],
+          "runtime_boundary": "Feature extraction and CTC decoding remain outside OM",
+          "feature_ranks": [
+            3
+          ],
+          "output_relation": "batch"
+        }
+      },
+      "definition_sha256": "c0d2371e2584104317b40767528b4223c53cb424855e6833f932c7dc2382b333"
+    },
+    "ctc-waveform": {
+      "group": "ctc-waveform",
+      "definition": {
+        "graph": {
+          "id": "speech-components/1",
+          "batch_size": 1,
+          "tensor_types": [
+            "BOOL",
+            "FLOAT",
+            "FLOAT16",
+            "INT32",
+            "INT64"
+          ],
+          "internal_tensor_types": [
+            "BOOL",
+            "FLOAT",
+            "FLOAT16",
+            "INT32",
+            "INT64",
+            "UINT8"
+          ],
+          "operator_domains": [
+            "",
+            "ai.onnx"
+          ],
+          "onnx_compatibility": "Model must pass the selected ONNX installation's schema and IR checks",
+          "local_functions": "Inline standard bodies before graph validation",
+          "dead_nodes": "Remove nodes unreachable from graph outputs; preserve the input interface",
+          "control_flow": "Excluded",
+          "random_sampling": "External inputs only; Dropout must have a proven inference mode",
+          "quantization": "Excluded from generic components; SenseVoice has a separate adapter",
+          "input_shapes": "Complete positive fixed dimensions; scalar inputs remain scalar",
+          "initializers": "Frozen weights/constants; initializer-backed inputs must not be overridden",
+          "intermediate_shapes": "Every live tensor must have an inferred fixed shape and supported type",
+          "output_shapes": "Reinfer from inputs and operations; positive fixed dimensions required",
+          "shape_folding": {
+            "sources": "Immutable integer constants and inferred tensor dimensions only",
+            "operators": [
+              "Abs",
+              "Add",
+              "Cast",
+              "Concat",
+              "Constant",
+              "Div",
+              "Equal",
+              "Gather",
+              "Greater",
+              "Identity",
+              "Less",
+              "Max",
+              "Min",
+              "Mod",
+              "Mul",
+              "Neg",
+              "Range",
+              "Reshape",
+              "Shape",
+              "Size",
+              "Slice",
+              "Squeeze",
+              "Sub",
+              "Unsqueeze",
+              "Where"
+            ],
+            "max_expression_elements": 4096,
+            "external_constants": "Load bounded integer/bool shape constants before inference",
+            "iteration": "Infer and fold until no additional expression can be folded"
+          },
+          "source_assets": "Fingerprint all source assets and recheck before and after preparation",
+          "compiler_support": "Outside this export contract; ATC and device validation are separate"
+        },
+        "component": {
+          "input_kind": "features",
+          "output_ranks": [
+            3
+          ],
+          "runtime_boundary": "Raw waveform and neural feature extraction are inside OM; CTC decoding remains outside",
+          "feature_ranks": [
+            2
+          ],
+          "output_relation": "batch"
+        }
+      },
+      "definition_sha256": "ab5fbbe02f591b5da6c79cfd9ed87186ba5610c3407b803c8850428a88c2abc1"
+    },
+    "parallel-acoustic": {
+      "group": "parallel-acoustic",
+      "definition": {
+        "graph": {
+          "id": "speech-components/1",
+          "batch_size": 1,
+          "tensor_types": [
+            "BOOL",
+            "FLOAT",
+            "FLOAT16",
+            "INT32",
+            "INT64"
+          ],
+          "internal_tensor_types": [
+            "BOOL",
+            "FLOAT",
+            "FLOAT16",
+            "INT32",
+            "INT64",
+            "UINT8"
+          ],
+          "operator_domains": [
+            "",
+            "ai.onnx"
+          ],
+          "onnx_compatibility": "Model must pass the selected ONNX installation's schema and IR checks",
+          "local_functions": "Inline standard bodies before graph validation",
+          "dead_nodes": "Remove nodes unreachable from graph outputs; preserve the input interface",
+          "control_flow": "Excluded",
+          "random_sampling": "External inputs only; Dropout must have a proven inference mode",
+          "quantization": "Excluded from generic components; SenseVoice has a separate adapter",
+          "input_shapes": "Complete positive fixed dimensions; scalar inputs remain scalar",
+          "initializers": "Frozen weights/constants; initializer-backed inputs must not be overridden",
+          "intermediate_shapes": "Every live tensor must have an inferred fixed shape and supported type",
+          "output_shapes": "Reinfer from inputs and operations; positive fixed dimensions required",
+          "shape_folding": {
+            "sources": "Immutable integer constants and inferred tensor dimensions only",
+            "operators": [
+              "Abs",
+              "Add",
+              "Cast",
+              "Concat",
+              "Constant",
+              "Div",
+              "Equal",
+              "Gather",
+              "Greater",
+              "Identity",
+              "Less",
+              "Max",
+              "Min",
+              "Mod",
+              "Mul",
+              "Neg",
+              "Range",
+              "Reshape",
+              "Shape",
+              "Size",
+              "Slice",
+              "Squeeze",
+              "Sub",
+              "Unsqueeze",
+              "Where"
+            ],
+            "max_expression_elements": 4096,
+            "external_constants": "Load bounded integer/bool shape constants before inference",
+            "iteration": "Infer and fold until no additional expression can be folded"
+          },
+          "source_assets": "Fingerprint all source assets and recheck before and after preparation",
+          "compiler_support": "Outside this export contract; ATC and device validation are separate"
+        },
+        "component": {
+          "input_kind": "tokens-or-features",
+          "output_ranks": [
+            3
+          ],
+          "runtime_boundary": "FastSpeech/FastPitch-style prepared parallel graph; length expansion may need a separate CPU stage",
+          "feature_ranks": [
+            3
+          ],
+          "output_relation": "batch"
+        }
+      },
+      "definition_sha256": "1121083756c0169690075c3cc1e3d61e6edf2b6bc4188a08a98dd43aec363b2e"
+    },
+    "flow-estimator": {
+      "group": "flow-estimator",
+      "definition": {
+        "graph": {
+          "id": "speech-components/1",
+          "batch_size": 1,
+          "tensor_types": [
+            "BOOL",
+            "FLOAT",
+            "FLOAT16",
+            "INT32",
+            "INT64"
+          ],
+          "internal_tensor_types": [
+            "BOOL",
+            "FLOAT",
+            "FLOAT16",
+            "INT32",
+            "INT64",
+            "UINT8"
+          ],
+          "operator_domains": [
+            "",
+            "ai.onnx"
+          ],
+          "onnx_compatibility": "Model must pass the selected ONNX installation's schema and IR checks",
+          "local_functions": "Inline standard bodies before graph validation",
+          "dead_nodes": "Remove nodes unreachable from graph outputs; preserve the input interface",
+          "control_flow": "Excluded",
+          "random_sampling": "External inputs only; Dropout must have a proven inference mode",
+          "quantization": "Excluded from generic components; SenseVoice has a separate adapter",
+          "input_shapes": "Complete positive fixed dimensions; scalar inputs remain scalar",
+          "initializers": "Frozen weights/constants; initializer-backed inputs must not be overridden",
+          "intermediate_shapes": "Every live tensor must have an inferred fixed shape and supported type",
+          "output_shapes": "Reinfer from inputs and operations; positive fixed dimensions required",
+          "shape_folding": {
+            "sources": "Immutable integer constants and inferred tensor dimensions only",
+            "operators": [
+              "Abs",
+              "Add",
+              "Cast",
+              "Concat",
+              "Constant",
+              "Div",
+              "Equal",
+              "Gather",
+              "Greater",
+              "Identity",
+              "Less",
+              "Max",
+              "Min",
+              "Mod",
+              "Mul",
+              "Neg",
+              "Range",
+              "Reshape",
+              "Shape",
+              "Size",
+              "Slice",
+              "Squeeze",
+              "Sub",
+              "Unsqueeze",
+              "Where"
+            ],
+            "max_expression_elements": 4096,
+            "external_constants": "Load bounded integer/bool shape constants before inference",
+            "iteration": "Infer and fold until no additional expression can be folded"
+          },
+          "source_assets": "Fingerprint all source assets and recheck before and after preparation",
+          "compiler_support": "Outside this export contract; ATC and device validation are separate"
+        },
+        "component": {
+          "input_kind": "features",
+          "output_ranks": [
+            3
+          ],
+          "runtime_boundary": "One estimator step; noise generation and iterative scheduling remain outside OM",
+          "feature_ranks": [
+            3
+          ],
+          "output_relation": "same-as-input"
+        }
+      },
+      "definition_sha256": "059c87aa2d59bf8f9a032abbb134c4b82992eafe097ecef0f9f0a245213fefba"
+    },
+    "matcha-estimator": {
+      "group": "matcha-estimator",
+      "definition": {
+        "graph": {
+          "id": "speech-components/1",
+          "batch_size": 1,
+          "tensor_types": [
+            "BOOL",
+            "FLOAT",
+            "FLOAT16",
+            "INT32",
+            "INT64"
+          ],
+          "internal_tensor_types": [
+            "BOOL",
+            "FLOAT",
+            "FLOAT16",
+            "INT32",
+            "INT64",
+            "UINT8"
+          ],
+          "operator_domains": [
+            "",
+            "ai.onnx"
+          ],
+          "onnx_compatibility": "Model must pass the selected ONNX installation's schema and IR checks",
+          "local_functions": "Inline standard bodies before graph validation",
+          "dead_nodes": "Remove nodes unreachable from graph outputs; preserve the input interface",
+          "control_flow": "Excluded",
+          "random_sampling": "External inputs only; Dropout must have a proven inference mode",
+          "quantization": "Excluded from generic components; SenseVoice has a separate adapter",
+          "input_shapes": "Complete positive fixed dimensions; scalar inputs remain scalar",
+          "initializers": "Frozen weights/constants; initializer-backed inputs must not be overridden",
+          "intermediate_shapes": "Every live tensor must have an inferred fixed shape and supported type",
+          "output_shapes": "Reinfer from inputs and operations; positive fixed dimensions required",
+          "shape_folding": {
+            "sources": "Immutable integer constants and inferred tensor dimensions only",
+            "operators": [
+              "Abs",
+              "Add",
+              "Cast",
+              "Concat",
+              "Constant",
+              "Div",
+              "Equal",
+              "Gather",
+              "Greater",
+              "Identity",
+              "Less",
+              "Max",
+              "Min",
+              "Mod",
+              "Mul",
+              "Neg",
+              "Range",
+              "Reshape",
+              "Shape",
+              "Size",
+              "Slice",
+              "Squeeze",
+              "Sub",
+              "Unsqueeze",
+              "Where"
+            ],
+            "max_expression_elements": 4096,
+            "external_constants": "Load bounded integer/bool shape constants before inference",
+            "iteration": "Infer and fold until no additional expression can be folded"
+          },
+          "source_assets": "Fingerprint all source assets and recheck before and after preparation",
+          "compiler_support": "Outside this export contract; ATC and device validation are separate"
+        },
+        "component": {
+          "input_kind": "features",
+          "output_ranks": [
+            3
+          ],
+          "runtime_boundary": "Prepared Matcha estimator only; prefix and Euler scheduling remain outside OM",
+          "feature_ranks": [
+            3
+          ],
+          "output_relation": "same-as-input"
+        }
+      },
+      "definition_sha256": "86c4ea73e1c77ce446392a1ca58ec919d9fdb02e5aeece9da7acf1ca95366e27"
+    },
+    "hifigan": {
+      "group": "hifigan",
+      "definition": {
+        "graph": {
+          "id": "speech-components/1",
+          "batch_size": 1,
+          "tensor_types": [
+            "BOOL",
+            "FLOAT",
+            "FLOAT16",
+            "INT32",
+            "INT64"
+          ],
+          "internal_tensor_types": [
+            "BOOL",
+            "FLOAT",
+            "FLOAT16",
+            "INT32",
+            "INT64",
+            "UINT8"
+          ],
+          "operator_domains": [
+            "",
+            "ai.onnx"
+          ],
+          "onnx_compatibility": "Model must pass the selected ONNX installation's schema and IR checks",
+          "local_functions": "Inline standard bodies before graph validation",
+          "dead_nodes": "Remove nodes unreachable from graph outputs; preserve the input interface",
+          "control_flow": "Excluded",
+          "random_sampling": "External inputs only; Dropout must have a proven inference mode",
+          "quantization": "Excluded from generic components; SenseVoice has a separate adapter",
+          "input_shapes": "Complete positive fixed dimensions; scalar inputs remain scalar",
+          "initializers": "Frozen weights/constants; initializer-backed inputs must not be overridden",
+          "intermediate_shapes": "Every live tensor must have an inferred fixed shape and supported type",
+          "output_shapes": "Reinfer from inputs and operations; positive fixed dimensions required",
+          "shape_folding": {
+            "sources": "Immutable integer constants and inferred tensor dimensions only",
+            "operators": [
+              "Abs",
+              "Add",
+              "Cast",
+              "Concat",
+              "Constant",
+              "Div",
+              "Equal",
+              "Gather",
+              "Greater",
+              "Identity",
+              "Less",
+              "Max",
+              "Min",
+              "Mod",
+              "Mul",
+              "Neg",
+              "Range",
+              "Reshape",
+              "Shape",
+              "Size",
+              "Slice",
+              "Squeeze",
+              "Sub",
+              "Unsqueeze",
+              "Where"
+            ],
+            "max_expression_elements": 4096,
+            "external_constants": "Load bounded integer/bool shape constants before inference",
+            "iteration": "Infer and fold until no additional expression can be folded"
+          },
+          "source_assets": "Fingerprint all source assets and recheck before and after preparation",
+          "compiler_support": "Outside this export contract; ATC and device validation are separate"
+        },
+        "component": {
+          "input_kind": "features",
+          "output_ranks": [
+            2,
+            3
+          ],
+          "runtime_boundary": "Parallel waveform generator; text frontend and acoustic model remain outside OM",
+          "feature_ranks": [
+            3,
+            4
+          ],
+          "output_relation": "mono-waveform"
+        }
+      },
+      "definition_sha256": "0f1ee41cd968328d33bd7a7014c2587d4f0e89d325579dea7e72d4f91d05d974"
+    },
+    "vocos": {
+      "group": "vocos",
+      "definition": {
+        "graph": {
+          "id": "speech-components/1",
+          "batch_size": 1,
+          "tensor_types": [
+            "BOOL",
+            "FLOAT",
+            "FLOAT16",
+            "INT32",
+            "INT64"
+          ],
+          "internal_tensor_types": [
+            "BOOL",
+            "FLOAT",
+            "FLOAT16",
+            "INT32",
+            "INT64",
+            "UINT8"
+          ],
+          "operator_domains": [
+            "",
+            "ai.onnx"
+          ],
+          "onnx_compatibility": "Model must pass the selected ONNX installation's schema and IR checks",
+          "local_functions": "Inline standard bodies before graph validation",
+          "dead_nodes": "Remove nodes unreachable from graph outputs; preserve the input interface",
+          "control_flow": "Excluded",
+          "random_sampling": "External inputs only; Dropout must have a proven inference mode",
+          "quantization": "Excluded from generic components; SenseVoice has a separate adapter",
+          "input_shapes": "Complete positive fixed dimensions; scalar inputs remain scalar",
+          "initializers": "Frozen weights/constants; initializer-backed inputs must not be overridden",
+          "intermediate_shapes": "Every live tensor must have an inferred fixed shape and supported type",
+          "output_shapes": "Reinfer from inputs and operations; positive fixed dimensions required",
+          "shape_folding": {
+            "sources": "Immutable integer constants and inferred tensor dimensions only",
+            "operators": [
+              "Abs",
+              "Add",
+              "Cast",
+              "Concat",
+              "Constant",
+              "Div",
+              "Equal",
+              "Gather",
+              "Greater",
+              "Identity",
+              "Less",
+              "Max",
+              "Min",
+              "Mod",
+              "Mul",
+              "Neg",
+              "Range",
+              "Reshape",
+              "Shape",
+              "Size",
+              "Slice",
+              "Squeeze",
+              "Sub",
+              "Unsqueeze",
+              "Where"
+            ],
+            "max_expression_elements": 4096,
+            "external_constants": "Load bounded integer/bool shape constants before inference",
+            "iteration": "Infer and fold until no additional expression can be folded"
+          },
+          "source_assets": "Fingerprint all source assets and recheck before and after preparation",
+          "compiler_support": "Outside this export contract; ATC and device validation are separate"
+        },
+        "component": {
+          "input_kind": "features",
+          "output_ranks": [
+            3
+          ],
+          "runtime_boundary": "Spectral vocoder network only; inverse STFT and chunk assembly remain outside OM",
+          "feature_ranks": [
+            3
+          ],
+          "output_relation": "three-equal-spectra"
+        }
+      },
+      "definition_sha256": "c0ce2d65f07ca9a2bccb9e5f7b7f59d54a6c16d0d355f719df46fb398ec5f96a"
+    },
+    "text-encoder": {
+      "group": "text-encoder",
+      "definition": {
+        "graph": {
+          "id": "text-components/1",
+          "batch_size": 1,
+          "tensor_types": [
+            "BOOL",
+            "FLOAT",
+            "FLOAT16",
+            "INT32",
+            "INT64"
+          ],
+          "internal_tensor_types": [
+            "BOOL",
+            "FLOAT",
+            "FLOAT16",
+            "INT32",
+            "INT64",
+            "UINT8"
+          ],
+          "operator_domains": [
+            "",
+            "ai.onnx"
+          ],
+          "onnx_compatibility": "Model must pass the selected ONNX installation's schema and IR checks",
+          "local_functions": "Inline standard bodies before graph validation",
+          "dead_nodes": "Remove nodes unreachable from graph outputs; preserve the input interface",
+          "control_flow": "Excluded",
+          "random_sampling": "External inputs only; Dropout must have a proven inference mode",
+          "quantization": "Excluded from generic components; SenseVoice has a separate adapter",
+          "input_shapes": "Complete positive fixed dimensions; scalar inputs remain scalar",
+          "initializers": "Frozen weights/constants; initializer-backed inputs must not be overridden",
+          "intermediate_shapes": "Every live tensor must have an inferred fixed shape and supported type",
+          "output_shapes": "Reinfer from inputs and operations; positive fixed dimensions required",
+          "shape_folding": {
+            "sources": "Immutable integer constants and inferred tensor dimensions only",
+            "operators": [
+              "Abs",
+              "Add",
+              "Cast",
+              "Concat",
+              "Constant",
+              "Div",
+              "Equal",
+              "Gather",
+              "Greater",
+              "Identity",
+              "Less",
+              "Max",
+              "Min",
+              "Mod",
+              "Mul",
+              "Neg",
+              "Range",
+              "Reshape",
+              "Shape",
+              "Size",
+              "Slice",
+              "Squeeze",
+              "Sub",
+              "Unsqueeze",
+              "Where"
+            ],
+            "max_expression_elements": 4096,
+            "external_constants": "Load bounded integer/bool shape constants before inference",
+            "iteration": "Infer and fold until no additional expression can be folded"
+          },
+          "source_assets": "Fingerprint all source assets and recheck before and after preparation",
+          "compiler_support": "Outside this export contract; ATC and device validation are separate"
+        },
+        "component": {
+          "input_kind": "tokens",
+          "output_ranks": [
+            3
+          ],
+          "runtime_boundary": "Fixed-length backbone only; tokenization, verdict positions, readout and calibration remain outside OM",
+          "feature_ranks": [
+            3
+          ],
+          "output_relation": "token-sequence"
+        }
+      },
+      "definition_sha256": "9a66e84e6837bc5604279d0b425763f97c7be2ef628dd16fca44cb30dba839a7"
+    }
+  }
+}

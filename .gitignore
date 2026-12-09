@@ -1,0 +1,7 @@
+__pycache__/
+.venv-onnx/
+*.om
+*.atc.log
+*.report.json
+*.sensevoice/
+*.work/

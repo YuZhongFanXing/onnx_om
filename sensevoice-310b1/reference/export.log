@@ -1,0 +1,10 @@
+{
+  "source": "/root/models/sensevoice/model.int8.onnx",
+  "source_sha256": "c71f0ce00bec95b07744e116345e33d8cbbe08cef896382cf907bf4b51a2cd51",
+  "transformation": "dequantized INT8 weights, removed activation quantization",
+  "recovered_original_fp32": false,
+  "mask_extent": "padded x time dimension plus four prompt frames; true length mask retained",
+  "converted_matmuls": 281,
+  "output": "/root/models/sensevoice-ascend310b1/model.dequantized.onnx",
+  "output_bytes": 937634389
+}

@@ -1,0 +1,55 @@
+{
+  "cpu_load_s": 24.019502591982018,
+  "npu_load_s": 24.811635543010198,
+  "npu_successful_executions": 18,
+  "scope": "three audio samples, six segments; no full 63-file regression",
+  "timing_note": "CPU: mean of two runs after compilation; NPU: sum of per-segment medians of three runs plus separately measured frontend; segmentation/file I/O excluded; background services active",
+  "samples": [
+    {
+      "audio": "results/smoke_04_5s.wav",
+      "duration_s": 5.0,
+      "cpu_s": 7.866505433485145,
+      "npu_copy_decode_s": 1.120079179003369,
+      "frontend_s": 0.0408424070046749,
+      "npu_waveform_estimate_s": 1.160921586008044,
+      "npu_execute_s": 0.6009795500140171,
+      "estimated_speedup": 6.776086798881038,
+      "npu_estimated_rtf": 0.2321843172016088,
+      "cpu_text": "一个钻井队通常有哪些人构成？请你说说甩单跟的故。",
+      "npu_text": "一个钻井队通常有哪些人构成？请你说说甩单跟的故。",
+      "normalized_text_equal": true
+    },
+    {
+      "audio": "recording_04.wav",
+      "duration_s": 23.2533125,
+      "cpu_s": 32.16972855903441,
+      "npu_copy_decode_s": 2.0851886089949403,
+      "frontend_s": 0.6675513679801952,
+      "npu_waveform_estimate_s": 2.7527399769751355,
+      "npu_execute_s": 1.2169976599980146,
+      "estimated_speedup": 11.686439267098633,
+      "npu_estimated_rtf": 0.11838055231808954,
+      "cpu_text": "一个钻井队通常有哪些人构成？请你说说甩单羹的过程。你知道西部端探公司吗？司钻岗位主要职责是什么？钻进中泵压突然下降，此钻该怎么做？发生一流，此钻第一套操作步骤是什么？",
+      "npu_text": "一个钻井队通常有哪些人构成？请你说说甩单羹的过程。你知道西部端探公司吗？司钻岗位主要职责是什么？钻进中泵压突然下降，此钻该怎么做？发生一流。此钻第一套操作步骤是什么？",
+      "normalized_text_equal": true,
+      "cpu_cer": 0.05333333333333334,
+      "npu_cer": 0.05333333333333334
+    },
+    {
+      "audio": "recording_03.wav",
+      "duration_s": 37.9306875,
+      "cpu_s": 48.40689684498648,
+      "npu_copy_decode_s": 3.164600635995157,
+      "frontend_s": 0.6853610940161161,
+      "npu_waveform_estimate_s": 3.849961730011273,
+      "npu_execute_s": 1.804882221040316,
+      "estimated_speedup": 12.573344942014458,
+      "npu_estimated_rtf": 0.10149991955751589,
+      "cpu_text": "什么是钻井液？主要作用是什么？什么是井喷？井喷发生的根本原因是什么？什么是卡钻？常见卡钻类型有哪些？什么是紧漏？紧漏有哪几类？固颈的目的是什么？主要工序是什么？一次紧控、二次井控分别是指什么？钻头主要有哪两类？适用地层，什么是紧闭失文，主要危害是什么？定向井是什么？定向钻井有什么用途？丝钻是什么？",
+      "npu_text": "什么是钻井液？主要作用是什么？什么是井喷？井喷发生的根本原因是什么？什么是卡钻？常见卡钻类型有哪些？什么是紧漏？紧漏有哪几类？固紧的目的是什么？主要工序是什么？一次紧控、二次井控分别是指什么？钻头主要有哪两类？适用地层，什么是紧闭湿文，主要危害是什么？定向井是什么？定向钻井有什么用途？丝钻是什么？",
+      "normalized_text_equal": false,
+      "cpu_cer": 0.144,
+      "npu_cer": 0.152
+    }
+  ]
+}

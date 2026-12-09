@@ -1,0 +1,485 @@
+{
+  "schema_version": 1,
+  "cases": [
+    {
+      "id": "ctc-aurora",
+      "group": "ctc",
+      "split": "development",
+      "repo": "mrfakename/AuroraASR-1M-ONNX",
+      "revision": "d652c38355e5f31fa732b4987910ad34e82736b5",
+      "source_path": "model.onnx",
+      "assets": [
+        {
+          "path": "model.onnx",
+          "bytes": 3903682,
+          "sha256": "63c1470b4f83e93d56d77782c85a7550b8751ce15c9c9bf0fcdcdc85b812093e",
+          "url": "https://huggingface.co/mrfakename/AuroraASR-1M-ONNX/resolve/d652c38355e5f31fa732b4987910ad34e82736b5/model.onnx"
+        }
+      ]
+    },
+    {
+      "id": "ctc-wenetspeech-yue",
+      "group": "ctc",
+      "split": "development",
+      "repo": "jackuh02/WenetSpeech-Yue-ASR-ONNX",
+      "revision": "2071548ac2b7db392984569f046df193061df496",
+      "source_path": "u2pp-conformer-yue/model.onnx",
+      "assets": [
+        {
+          "path": "model.onnx",
+          "bytes": 360832061,
+          "sha256": "4791f3607d72df63873b13d0953d7054ed0362cf16c943abfebb3de50f2e562a",
+          "url": "https://huggingface.co/jackuh02/WenetSpeech-Yue-ASR-ONNX/resolve/2071548ac2b7db392984569f046df193061df496/u2pp-conformer-yue/model.onnx"
+        }
+      ]
+    },
+    {
+      "id": "ctc-espeak",
+      "group": "ctc",
+      "split": "development",
+      "repo": "sadda-speech/wav2vec2-espeak-ctc",
+      "revision": "fce273e5ab08dcc6090fdf51b5893cf76b038e70",
+      "source_path": "model.onnx",
+      "assets": [
+        {
+          "path": "model.onnx",
+          "bytes": 635089013,
+          "sha256": "35c2f8484b74737c7816e8762c095d6f7dc40ded7c36d249c8134d8f30d717b4",
+          "url": "https://huggingface.co/sadda-speech/wav2vec2-espeak-ctc/resolve/fce273e5ab08dcc6090fdf51b5893cf76b038e70/model.onnx"
+        }
+      ]
+    },
+    {
+      "id": "ctc-mms-fa",
+      "group": "ctc",
+      "split": "holdout",
+      "repo": "toc3/mms-fa-onnx",
+      "revision": "259b06ee19af763597f91ae34f4760d325109938",
+      "source_path": "model.onnx",
+      "assets": [
+        {
+          "path": "model.onnx",
+          "bytes": 1262352580,
+          "sha256": "31fc3e043343b95073f8eb71967c21a4d4d482bbb97b2200d3d9de9d9a96a186",
+          "url": "https://huggingface.co/toc3/mms-fa-onnx/resolve/259b06ee19af763597f91ae34f4760d325109938/model.onnx"
+        }
+      ]
+    },
+    {
+      "id": "ctc-omniasr-300m",
+      "group": "ctc",
+      "split": "holdout",
+      "repo": "contala/omniasr-ctc-300m-onnx",
+      "revision": "76e08babc4940edb64c0b87f2f85392165843076",
+      "source_path": "model.onnx",
+      "assets": [
+        {
+          "path": "model.onnx",
+          "bytes": 1302396166,
+          "sha256": "9652644058b4094dc14ec3d538c2e29e3618501cdd55f9b519e372b22c2778cf",
+          "url": "https://huggingface.co/contala/omniasr-ctc-300m-onnx/resolve/76e08babc4940edb64c0b87f2f85392165843076/model.onnx"
+        }
+      ]
+    },
+    {
+      "id": "parallel-optispeech-bookbot",
+      "group": "parallel-acoustic",
+      "split": "development",
+      "repo": "OpenVoiceOS/phoonnx-optispeech",
+      "revision": "cf254d4ceb31059478bbf8e005bdb938d9cb78df",
+      "source_path": "bookbot__OptiSpeech-ConvNext-TTS-es-CO-Marcia-v1/model.onnx",
+      "assets": [
+        {
+          "path": "model.onnx",
+          "bytes": 71585058,
+          "sha256": "d78285283fbfa11cd207a395be5143110965df582341e73966e9db265b1659a5",
+          "url": "https://huggingface.co/OpenVoiceOS/phoonnx-optispeech/resolve/cf254d4ceb31059478bbf8e005bdb938d9cb78df/bookbot__OptiSpeech-ConvNext-TTS-es-CO-Marcia-v1/model.onnx"
+        }
+      ]
+    },
+    {
+      "id": "parallel-optispeech-convnext",
+      "group": "parallel-acoustic",
+      "split": "development",
+      "repo": "OpenVoiceOS/phoonnx-optispeech",
+      "revision": "cf254d4ceb31059478bbf8e005bdb938d9cb78df",
+      "source_path": "mush42__optispeech-convnext-en-us-emily/model.onnx",
+      "assets": [
+        {
+          "path": "model.onnx",
+          "bytes": 69804139,
+          "sha256": "d3be52fe6a2304f484bef0dd1a0489b1c042704e132e17b01685a9e99122c0e3",
+          "url": "https://huggingface.co/OpenVoiceOS/phoonnx-optispeech/resolve/cf254d4ceb31059478bbf8e005bdb938d9cb78df/mush42__optispeech-convnext-en-us-emily/model.onnx"
+        }
+      ]
+    },
+    {
+      "id": "parallel-optispeech-emily",
+      "group": "parallel-acoustic",
+      "split": "development",
+      "repo": "OpenVoiceOS/phoonnx-optispeech",
+      "revision": "cf254d4ceb31059478bbf8e005bdb938d9cb78df",
+      "source_path": "mush42__optispeech-lightspeech-en-us-emily/model.onnx",
+      "assets": [
+        {
+          "path": "model.onnx",
+          "bytes": 40337319,
+          "sha256": "54817b555215b66bb5f5c06901218901eee7becc13b390ddbf2dfb78e169b109",
+          "url": "https://huggingface.co/OpenVoiceOS/phoonnx-optispeech/resolve/cf254d4ceb31059478bbf8e005bdb938d9cb78df/mush42__optispeech-lightspeech-en-us-emily/model.onnx"
+        }
+      ]
+    },
+    {
+      "id": "parallel-optispeech-mike",
+      "group": "parallel-acoustic",
+      "split": "holdout",
+      "repo": "OpenVoiceOS/phoonnx-optispeech",
+      "revision": "cf254d4ceb31059478bbf8e005bdb938d9cb78df",
+      "source_path": "mush42__optispeech-lightspeech-en-us-mike/model.onnx",
+      "assets": [
+        {
+          "path": "model.onnx",
+          "bytes": 46284508,
+          "sha256": "15444a601a2c8eb52a4bc00626f2720a5bbbbe80c94c399b0bc9b7d00339b266",
+          "url": "https://huggingface.co/OpenVoiceOS/phoonnx-optispeech/resolve/cf254d4ceb31059478bbf8e005bdb938d9cb78df/mush42__optispeech-lightspeech-en-us-mike/model.onnx"
+        }
+      ]
+    },
+    {
+      "id": "parallel-clarvia",
+      "group": "parallel-acoustic",
+      "split": "holdout",
+      "repo": "wite-tech/clarvia-tts-tiny",
+      "revision": "51023684a0a39742455c838e9d1d8714d3ae7289",
+      "source_path": "onnx/model.onnx",
+      "assets": [
+        {
+          "path": "model.onnx",
+          "bytes": 21378871,
+          "sha256": "2b832f9fa46ed9782b2fe32b8c83c5389315ed3cd8c285242dcc61a7c39dd49c",
+          "url": "https://huggingface.co/wite-tech/clarvia-tts-tiny/resolve/51023684a0a39742455c838e9d1d8714d3ae7289/onnx/model.onnx"
+        }
+      ]
+    },
+    {
+      "id": "flow-matcha-female-1",
+      "group": "flow-estimator",
+      "split": "development",
+      "repo": "machinekind/Matcha-TTS-PL",
+      "revision": "059bc8d1e8102a6f33980b850fefa1585fcf39d6",
+      "source_path": "onnx/female_voxcpm_1/matcha_pl_t2.onnx",
+      "assets": [
+        {
+          "path": "matcha_pl_t2.onnx",
+          "bytes": 139965159,
+          "sha256": "da33e60c4420a91497a2a9502e8eff9a3b214fb4b69c68f0c999d97003d1870b",
+          "url": "https://huggingface.co/machinekind/Matcha-TTS-PL/resolve/059bc8d1e8102a6f33980b850fefa1585fcf39d6/onnx/female_voxcpm_1/matcha_pl_t2.onnx"
+        }
+      ]
+    },
+    {
+      "id": "flow-matcha-female-2",
+      "group": "flow-estimator",
+      "split": "development",
+      "repo": "machinekind/Matcha-TTS-PL",
+      "revision": "059bc8d1e8102a6f33980b850fefa1585fcf39d6",
+      "source_path": "onnx/female_voxcpm_2/matcha_pl_t2.onnx",
+      "assets": [
+        {
+          "path": "matcha_pl_t2.onnx",
+          "bytes": 139965159,
+          "sha256": "1e2281636960b30906d79c90288527efa54f00b7ee1117e22b5d359e60430ba5",
+          "url": "https://huggingface.co/machinekind/Matcha-TTS-PL/resolve/059bc8d1e8102a6f33980b850fefa1585fcf39d6/onnx/female_voxcpm_2/matcha_pl_t2.onnx"
+        }
+      ]
+    },
+    {
+      "id": "flow-matcha-female-3",
+      "group": "flow-estimator",
+      "split": "development",
+      "repo": "machinekind/Matcha-TTS-PL",
+      "revision": "059bc8d1e8102a6f33980b850fefa1585fcf39d6",
+      "source_path": "onnx/female_voxcpm_3/matcha_pl_t2.onnx",
+      "assets": [
+        {
+          "path": "matcha_pl_t2.onnx",
+          "bytes": 87964892,
+          "sha256": "015cc6306259fdb1959d18e7b6626b7513bb49ea2c5b3f5e2245da0bdd85a81e",
+          "url": "https://huggingface.co/machinekind/Matcha-TTS-PL/resolve/059bc8d1e8102a6f33980b850fefa1585fcf39d6/onnx/female_voxcpm_3/matcha_pl_t2.onnx"
+        }
+      ]
+    },
+    {
+      "id": "flow-matcha-male-2",
+      "group": "flow-estimator",
+      "split": "holdout",
+      "repo": "machinekind/Matcha-TTS-PL",
+      "revision": "059bc8d1e8102a6f33980b850fefa1585fcf39d6",
+      "source_path": "onnx/male_voxcpm_2/matcha_pl_t2.onnx",
+      "assets": [
+        {
+          "path": "matcha_pl_t2.onnx",
+          "bytes": 139965159,
+          "sha256": "184f38599edf795c66979819f4c57885635423d2579adfc5f3d0add46d95f564",
+          "url": "https://huggingface.co/machinekind/Matcha-TTS-PL/resolve/059bc8d1e8102a6f33980b850fefa1585fcf39d6/onnx/male_voxcpm_2/matcha_pl_t2.onnx"
+        }
+      ]
+    },
+    {
+      "id": "flow-matcha-male-3",
+      "group": "flow-estimator",
+      "split": "holdout",
+      "repo": "machinekind/Matcha-TTS-PL",
+      "revision": "059bc8d1e8102a6f33980b850fefa1585fcf39d6",
+      "source_path": "onnx/male_voxcpm_3/matcha_pl_t2.onnx",
+      "assets": [
+        {
+          "path": "matcha_pl_t2.onnx",
+          "bytes": 87964892,
+          "sha256": "2d0d39734a140bc5c52b90d64092a70896ec9ea5b9b812387b1a4f9cfaabdb5f",
+          "url": "https://huggingface.co/machinekind/Matcha-TTS-PL/resolve/059bc8d1e8102a6f33980b850fefa1585fcf39d6/onnx/male_voxcpm_3/matcha_pl_t2.onnx"
+        }
+      ]
+    },
+    {
+      "id": "gan-belarusian",
+      "group": "hifigan",
+      "split": "development",
+      "repo": "OpenVoiceOS/phoonnx-vocoders",
+      "revision": "71f313fd2cf3f9897b7fb850fb9514f7e83689c7",
+      "source_path": "be-common-voice-hifigan/model.onnx",
+      "assets": [
+        {
+          "path": "model.onnx",
+          "bytes": 55743657,
+          "sha256": "8dc46f00e606af4c02024f8ecf94e263003c910e2a60d33c12b4fe6754570712",
+          "url": "https://huggingface.co/OpenVoiceOS/phoonnx-vocoders/resolve/71f313fd2cf3f9897b7fb850fb9514f7e83689c7/be-common-voice-hifigan/model.onnx"
+        }
+      ]
+    },
+    {
+      "id": "gan-turkish",
+      "group": "hifigan",
+      "split": "development",
+      "repo": "OpenVoiceOS/phoonnx-vocoders",
+      "revision": "71f313fd2cf3f9897b7fb850fb9514f7e83689c7",
+      "source_path": "tr-common-voice-hifigan/model.onnx",
+      "assets": [
+        {
+          "path": "model.onnx",
+          "bytes": 55743657,
+          "sha256": "340ccb248e700e9339ad7f49b50d2e21aa841b1f1cdf3d0eae96edaa1f26624e",
+          "url": "https://huggingface.co/OpenVoiceOS/phoonnx-vocoders/resolve/71f313fd2cf3f9897b7fb850fb9514f7e83689c7/tr-common-voice-hifigan/model.onnx"
+        }
+      ]
+    },
+    {
+      "id": "gan-melgan-english",
+      "group": "hifigan",
+      "split": "development",
+      "repo": "OpenVoiceOS/phoonnx-vocoders",
+      "revision": "71f313fd2cf3f9897b7fb850fb9514f7e83689c7",
+      "source_path": "en-ljspeech-multiband-melgan/model.onnx",
+      "assets": [
+        {
+          "path": "model.onnx",
+          "bytes": 10203643,
+          "sha256": "83c1806a2cf82614c4f7adc26de68f9371e4b032e336043dfc5dc0454cc72c06",
+          "url": "https://huggingface.co/OpenVoiceOS/phoonnx-vocoders/resolve/71f313fd2cf3f9897b7fb850fb9514f7e83689c7/en-ljspeech-multiband-melgan/model.onnx"
+        }
+      ]
+    },
+    {
+      "id": "gan-melgan-ukrainian",
+      "group": "hifigan",
+      "split": "holdout",
+      "repo": "OpenVoiceOS/phoonnx-vocoders",
+      "revision": "71f313fd2cf3f9897b7fb850fb9514f7e83689c7",
+      "source_path": "uk-mai-multiband-melgan/model.onnx",
+      "assets": [
+        {
+          "path": "model.onnx",
+          "bytes": 10203643,
+          "sha256": "4092a3d52ad7a8e2fb10a7cc84c406a60c48ee3b011a8486563e5b016e5941ca",
+          "url": "https://huggingface.co/OpenVoiceOS/phoonnx-vocoders/resolve/71f313fd2cf3f9897b7fb850fb9514f7e83689c7/uk-mai-multiband-melgan/model.onnx"
+        }
+      ]
+    },
+    {
+      "id": "gan-larynx-vctk",
+      "group": "hifigan",
+      "split": "holdout",
+      "repo": "OpenVoiceOS/phoonnx-vocoders",
+      "revision": "71f313fd2cf3f9897b7fb850fb9514f7e83689c7",
+      "source_path": "larynx-hifigan-vctk-small/model.onnx",
+      "assets": [
+        {
+          "path": "model.onnx",
+          "bytes": 5856655,
+          "sha256": "9ed83b0ccb281094b4f997e5e673acc8f5163218b2ba68ff4d0f7321bc881875",
+          "url": "https://huggingface.co/OpenVoiceOS/phoonnx-vocoders/resolve/71f313fd2cf3f9897b7fb850fb9514f7e83689c7/larynx-hifigan-vctk-small/model.onnx"
+        }
+      ]
+    },
+    {
+      "id": "vocos-arabic",
+      "group": "vocos",
+      "split": "development",
+      "repo": "OpenVoiceOS/phoonnx-vocoders",
+      "revision": "71f313fd2cf3f9897b7fb850fb9514f7e83689c7",
+      "source_path": "tts-arabic-vocos/model.onnx",
+      "assets": [
+        {
+          "path": "model.onnx",
+          "bytes": 58783147,
+          "sha256": "c623ade03ef026870e2df1225e3865b3352af2feaa093bc7c941ad29f9aebe65",
+          "url": "https://huggingface.co/OpenVoiceOS/phoonnx-vocoders/resolve/71f313fd2cf3f9897b7fb850fb9514f7e83689c7/tts-arabic-vocos/model.onnx"
+        }
+      ]
+    },
+    {
+      "id": "vocos-koko-fp16",
+      "group": "vocos",
+      "split": "development",
+      "repo": "mrfakename/koko-tts-ONNX",
+      "revision": "5b0f7f58b00d0a03795f85b530239c0e676b34a6",
+      "source_path": "onnx/vocoder_fp16.onnx",
+      "assets": [
+        {
+          "path": "vocoder_fp16.onnx",
+          "bytes": 31297690,
+          "sha256": "add273b108c9406a02bebd2ec313fd9cc7d73d0ab6eea79dbb675f98b80190da",
+          "url": "https://huggingface.co/mrfakename/koko-tts-ONNX/resolve/5b0f7f58b00d0a03795f85b530239c0e676b34a6/onnx/vocoder_fp16.onnx"
+        }
+      ]
+    },
+    {
+      "id": "vocos-wetdog-24k",
+      "group": "vocos",
+      "split": "development",
+      "repo": "wetdog/vocos-mel-24khz-onnx",
+      "revision": "0c0dc6e946e96f8bd6b69c74a9367e596cafa283",
+      "source_path": "mel_spec_24khz.onnx",
+      "assets": [
+        {
+          "path": "mel_spec_24khz.onnx",
+          "bytes": 54156978,
+          "sha256": "a84c58728a769e8a98eeca75bb89102987db0028e5e3d44b45af2ae3ef0104e2",
+          "url": "https://huggingface.co/wetdog/vocos-mel-24khz-onnx/resolve/0c0dc6e946e96f8bd6b69c74a9367e596cafa283/mel_spec_24khz.onnx"
+        }
+      ]
+    },
+    {
+      "id": "vocos-f5-decode",
+      "group": "vocos",
+      "split": "holdout",
+      "repo": "OpenVoiceOS/phoonnx-f5tts",
+      "revision": "8194791ce1e3377af9a47acc4f17fff3067cfe87",
+      "source_path": "f5tts-v1-base/F5_Decode.onnx",
+      "assets": [
+        {
+          "path": "F5_Decode.onnx",
+          "bytes": 62546929,
+          "sha256": "b5679f9279ea797db83b67477ebfe2f6f0a38eadf7bdc351a1f7eaae9b302ab9",
+          "url": "https://huggingface.co/OpenVoiceOS/phoonnx-f5tts/resolve/8194791ce1e3377af9a47acc4f17fff3067cfe87/f5tts-v1-base/F5_Decode.onnx"
+        }
+      ]
+    },
+    {
+      "id": "vocos-tw-asante-decode",
+      "group": "vocos",
+      "split": "holdout",
+      "repo": "OpenVoiceOS/phoonnx-f5tts",
+      "revision": "8194791ce1e3377af9a47acc4f17fff3067cfe87",
+      "source_path": "tw-asante-openbible/F5_Decode.onnx",
+      "assets": [
+        {
+          "path": "F5_Decode.onnx",
+          "bytes": 58359935,
+          "sha256": "b902a2b587c54ae50d2664d4de465c4d45fb68be608bf9ace2bdd921db5622d5",
+          "url": "https://huggingface.co/OpenVoiceOS/phoonnx-f5tts/resolve/8194791ce1e3377af9a47acc4f17fff3067cfe87/tw-asante-openbible/F5_Decode.onnx"
+        }
+      ]
+    },
+    {
+      "id": "text-e5-small",
+      "group": "text-encoder",
+      "split": "development",
+      "repo": "intfloat/e5-small-v2",
+      "revision": "ffb93f3bd4047442299a41ebb6fa998a38507c52",
+      "source_path": "model.onnx",
+      "assets": [
+        {
+          "path": "model.onnx",
+          "bytes": 133093468,
+          "sha256": "4b8205be2a3c5fc53c6534d76a2012064f7309c162b806f2889c6ec8ec4fdcba",
+          "url": "https://huggingface.co/intfloat/e5-small-v2/resolve/ffb93f3bd4047442299a41ebb6fa998a38507c52/model.onnx"
+        }
+      ]
+    },
+    {
+      "id": "text-bge-small",
+      "group": "text-encoder",
+      "split": "development",
+      "repo": "BAAI/bge-small-en-v1.5",
+      "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+      "source_path": "onnx/model.onnx",
+      "assets": [
+        {
+          "path": "model.onnx",
+          "bytes": 133093490,
+          "sha256": "828e1496d7fabb79cfa4dcd84fa38625c0d3d21da474a00f08db0f559940cf35",
+          "url": "https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/onnx/model.onnx"
+        }
+      ]
+    },
+    {
+      "id": "text-redhat-bge-sparse",
+      "group": "text-encoder",
+      "split": "development",
+      "repo": "RedHatAI/bge-small-en-v1.5-sparse",
+      "revision": "4800c91428523a28b2feb522f6a9b05f5fef9bc1",
+      "source_path": "model.onnx",
+      "assets": [
+        {
+          "path": "model.onnx",
+          "bytes": 69498060,
+          "sha256": "a26afff5865d186618d56b2a6b69d166891e301ca9e06f3265a97876cfd23c07",
+          "url": "https://huggingface.co/RedHatAI/bge-small-en-v1.5-sparse/resolve/4800c91428523a28b2feb522f6a9b05f5fef9bc1/model.onnx"
+        }
+      ]
+    },
+    {
+      "id": "text-multilingual-minilm",
+      "group": "text-encoder",
+      "split": "holdout",
+      "repo": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+      "source_path": "onnx/model.onnx",
+      "assets": [
+        {
+          "path": "model.onnx",
+          "bytes": 470301610,
+          "sha256": "10f7a088420252b26caf819236ca2c9d2987afd0fc06fec7553b542a5655a05a",
+          "url": "https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/resolve/e8f8c211226b894fcb81acc59f3b34ba3efd5f42/onnx/model.onnx"
+        }
+      ]
+    },
+    {
+      "id": "text-multilingual-e5-small",
+      "group": "text-encoder",
+      "split": "holdout",
+      "repo": "intfloat/multilingual-e5-small",
+      "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+      "source_path": "onnx/model.onnx",
+      "assets": [
+        {
+          "path": "model.onnx",
+          "bytes": 470268510,
+          "sha256": "ca456c06b3a9505ddfd9131408916dd79290368331e7d76bb621f1cba6bc8665",
+          "url": "https://huggingface.co/intfloat/multilingual-e5-small/resolve/614241f622f53c4eeff9890bdc4f31cfecc418b3/onnx/model.onnx"
+        }
+      ]
+    }
+  ]
+}

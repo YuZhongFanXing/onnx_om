@@ -1,0 +1,7 @@
+# Validated fallback dependencies; Python 3.12 on Linux aarch64.
+numpy>=1.23.5,<2
+onnx==1.17.0
+onnxsim==0.8.1
+# Required when importing onnxsim's FP8 helpers, including basic simplify usage.
+ml-dtypes==0.5.4
+onnxruntime==1.19.2

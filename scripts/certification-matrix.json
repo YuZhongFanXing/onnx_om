@@ -1,0 +1,461 @@
+{
+  "schema_version": 1,
+  "target": {
+    "soc": "Ascend310B1",
+    "cann": "8.0.0",
+    "host_os": "linux",
+    "host_cpu": "aarch64"
+  },
+  "min_structures_per_group": 2,
+  "cases": [
+    {
+      "id": "ctc-sensevoice-fp32",
+      "group": "ctc",
+      "exporter": "local-sensevoice-finetune",
+      "revision": "sha256:3adba07f0cf0b12976a035e5c52fd6088e480e30f4a9c9c5a2382563e4a59e23",
+      "model": "语言识别/training/sensevoice/exports/driller-cabin-speech-free-v1/model.onnx",
+      "input_shape": "x:1,256,560;x_length:1;language:1;text_norm:1",
+      "primary_output": "logits",
+      "assets": [
+        {
+          "path": "语言识别/training/sensevoice/exports/driller-cabin-speech-free-v1/model.onnx",
+          "sha256": "3adba07f0cf0b12976a035e5c52fd6088e480e30f4a9c9c5a2382563e4a59e23"
+        }
+      ],
+      "environment": {
+        "ATC_INPUT_FORMAT": "ND",
+        "ATC_PRECISION_MODE": "allow_fp32_to_fp16",
+        "ATC_HOST_ENV_OS": "linux",
+        "ATC_HOST_ENV_CPU": "aarch64"
+      },
+      "allow_unproven_shapes": true,
+      "feature_input": "x"
+    },
+    {
+      "id": "ctc-firered-fp32",
+      "group": "ctc",
+      "exporter": "FireRed-ASR2-CTC",
+      "revision": "5816c6e906b01242cb707fd989967a8db8b2a556",
+      "model": "var/onnx-om-trials/downloads/firered-fp32/model.onnx",
+      "input_shape": "x:1,256,80;x_lens:1",
+      "primary_output": "log_probs",
+      "assets": [
+        {
+          "path": "var/onnx-om-trials/downloads/firered-fp32/model.onnx",
+          "sha256": "125cbbc046c6a299a36022582cabd98443156e5f04a1db7eb89243b421ec9070",
+          "url": "https://huggingface.co/csukuangfj2/sherpa-onnx-fire-red-asr2-ctc-zh_en-2026-02-25/resolve/5816c6e906b01242cb707fd989967a8db8b2a556/model.onnx"
+        },
+        {
+          "path": "var/onnx-om-trials/downloads/firered-fp32/model.weights",
+          "sha256": "ee8ed03b1a0968418981d88d927d5e8daaa9260bc668b36ea6b3c6eb243d6d04",
+          "url": "https://huggingface.co/csukuangfj2/sherpa-onnx-fire-red-asr2-ctc-zh_en-2026-02-25/resolve/5816c6e906b01242cb707fd989967a8db8b2a556/model.weights"
+        }
+      ],
+      "environment": {
+        "ATC_INPUT_FORMAT": "ND",
+        "ATC_PRECISION_MODE": "allow_fp32_to_fp16",
+        "SOC_VERSION": "Ascend310B1",
+        "ATC_HOST_ENV_OS": "linux",
+        "ATC_HOST_ENV_CPU": "aarch64"
+      },
+      "allow_unproven_shapes": true,
+      "feature_input": "x",
+      "source_url": "https://huggingface.co/csukuangfj2/sherpa-onnx-fire-red-asr2-ctc-zh_en-2026-02-25/tree/5816c6e906b01242cb707fd989967a8db8b2a556"
+    },
+    {
+      "id": "parallel-arabic-fastpitch-128",
+      "group": "parallel-acoustic",
+      "exporter": "Arabic-FastPitch-decoder",
+      "revision": "sha256:c4c563cccc495207b5432df3d586660c10c693aeede8c1a8afae71cb300412ca",
+      "model": "var/onnx-om-matrix/arabic/fastpitch-decoder-128.onnx",
+      "input_shape": "expanded_hidden:1,128,384;valid_mask:1,128,1",
+      "primary_output": "mel_spec",
+      "assets": [
+        {
+          "path": "var/onnx-om-matrix/arabic/fastpitch-decoder-128.onnx",
+          "sha256": "c4c563cccc495207b5432df3d586660c10c693aeede8c1a8afae71cb300412ca"
+        }
+      ],
+      "environment": {
+        "ATC_INPUT_FORMAT": "ND",
+        "ATC_PRECISION_MODE": "allow_fp32_to_fp16",
+        "ATC_HOST_ENV_OS": "linux",
+        "ATC_HOST_ENV_CPU": "aarch64"
+      },
+      "allow_unproven_shapes": true,
+      "feature_input": "expanded_hidden",
+      "source_url": "https://huggingface.co/nipponjo/tts-arabic-onnx/tree/ab2743a274e5efbca8c2863dbe303ec18ee6593b"
+    },
+    {
+      "id": "parallel-sopho-fastspeech2-128",
+      "group": "parallel-acoustic",
+      "exporter": "Sopho-FastSpeech2-decoder",
+      "revision": "sha256:9965f839fe8e2b27bbe92d9300e9a2ddc8cc8da5905f4b976ababbcc32826806",
+      "model": "var/onnx-om-matrix/sopho/decoder-128-v2.onnx",
+      "input_shape": "decoder_state:1,128,256",
+      "primary_output": "mel",
+      "assets": [
+        {
+          "path": "var/onnx-om-matrix/sopho/decoder-128-v2.onnx",
+          "sha256": "9965f839fe8e2b27bbe92d9300e9a2ddc8cc8da5905f4b976ababbcc32826806"
+        }
+      ],
+      "environment": {
+        "ATC_INPUT_FORMAT": "ND",
+        "ATC_PRECISION_MODE": "allow_fp32_to_fp16",
+        "ATC_HOST_ENV_OS": "linux",
+        "ATC_HOST_ENV_CPU": "aarch64"
+      },
+      "allow_unproven_shapes": false,
+      "feature_input": "decoder_state",
+      "source_url": "https://huggingface.co/Sopho/sopho-poetry-tts/tree/baf26a5416a47d08c04f4d7378726ff39c84037f"
+    },
+    {
+      "id": "parallel-primetts-128",
+      "group": "parallel-acoustic",
+      "exporter": "PrimeTTS-acoustic-decoder",
+      "revision": "f5c772ff43dfe30be3fc3279a3dbfdc3378573af",
+      "model": "var/onnx-om-matrix/primetts/acoustic_decoder_16k.onnx",
+      "input_shape": "frames:1,128,168;frame_meta:1,128,8;local_ctx_raw:1,128,504;abs_pos:1,128;pitch_frame:1,128,2;frame_mask:1,128",
+      "primary_output": "mel",
+      "assets": [
+        {
+          "path": "var/onnx-om-matrix/primetts/acoustic_decoder_16k.onnx",
+          "sha256": "ce58b78216779b07b60f2620f971c667ddf0bc7707f38c7179bbc6b8db817d0f",
+          "url": "https://huggingface.co/Luigi/PrimeTTS/resolve/f5c772ff43dfe30be3fc3279a3dbfdc3378573af/v1b_16k/acoustic_decoder.onnx"
+        }
+      ],
+      "environment": {
+        "ATC_INPUT_FORMAT": "ND",
+        "ATC_PRECISION_MODE": "allow_fp32_to_fp16",
+        "ATC_HOST_ENV_OS": "linux",
+        "ATC_HOST_ENV_CPU": "aarch64"
+      },
+      "allow_unproven_shapes": false,
+      "feature_input": "frames",
+      "source_url": "https://huggingface.co/Luigi/PrimeTTS/blob/f5c772ff43dfe30be3fc3279a3dbfdc3378573af/v1b_16k/acoustic_decoder.onnx"
+    },
+    {
+      "id": "flow-koko-128",
+      "group": "flow-estimator",
+      "exporter": "mrfakename/koko-tts-ONNX",
+      "revision": "5b0f7f58b00d0a03795f85b530239c0e676b34a6",
+      "model": "var/onnx-om-matrix/koko/flow_step_rewritten_repo.onnx",
+      "input_shape": "x:1,100,128;mu:1,100,128;spk_emb:1,256;t:1;dt:1;cfg:1",
+      "primary_output": "x_next",
+      "assets": [
+        {
+          "path": "var/onnx-om-matrix/koko/flow_step_rewritten_repo.onnx",
+          "sha256": "93afa8e67a6310bf9c3e17c49740e8dae574a9bb2f99721d8d7c7cfd2b983702"
+        },
+        {
+          "path": "var/onnx-om-matrix/koko/flow_step_rewritten_repo.onnx.weights",
+          "sha256": "34350751e31cb6d1685248b24c1c66950781cd0a31204fe35ec3dc4861b88851"
+        }
+      ],
+      "environment": {
+        "ATC_INPUT_FORMAT": "ND",
+        "ATC_PRECISION_MODE": "allow_fp32_to_fp16",
+        "ATC_HOST_ENV_OS": "linux",
+        "ATC_HOST_ENV_CPU": "aarch64"
+      },
+      "allow_unproven_shapes": false,
+      "feature_input": "x",
+      "source_url": "https://huggingface.co/mrfakename/koko-tts-ONNX/tree/5b0f7f58b00d0a03795f85b530239c0e676b34a6"
+    },
+    {
+      "id": "flow-matcha-board-96",
+      "group": "flow-estimator",
+      "exporter": "local-matcha-acoustic-split",
+      "revision": "sha256:fb84abbc75f5f9731be3926952941afd957689f69c882514c1e80311929d6cd6",
+      "model": "var/onnx-om-matrix/matcha-board/estimator_96_opt.onnx",
+      "input_shape": "mu:1,80,96;mask:1,1,96;state:1,80,96;time_embedding:1,160",
+      "primary_output": "velocity",
+      "assets": [
+        {
+          "path": "var/onnx-om-matrix/matcha-board/estimator_96_opt.onnx",
+          "sha256": "fb84abbc75f5f9731be3926952941afd957689f69c882514c1e80311929d6cd6"
+        }
+      ],
+      "environment": {
+        "ATC_INPUT_FORMAT": "ND",
+        "ATC_PRECISION_MODE": "allow_fp32_to_fp16",
+        "ATC_HOST_ENV_OS": "linux",
+        "ATC_HOST_ENV_CPU": "aarch64"
+      },
+      "allow_unproven_shapes": false,
+      "feature_input": "state"
+    },
+    {
+      "id": "matcha-koko-128",
+      "group": "matcha-estimator",
+      "exporter": "mrfakename/koko-tts-ONNX",
+      "revision": "5b0f7f58b00d0a03795f85b530239c0e676b34a6",
+      "model": "var/onnx-om-matrix/koko/velocity_rewritten_repo.onnx",
+      "input_shape": "x:1,100,128;mu:1,100,128;spk_emb:1,256;t:1;cfg:1",
+      "primary_output": "velocity",
+      "assets": [
+        {
+          "path": "var/onnx-om-matrix/koko/velocity_rewritten_repo.onnx",
+          "sha256": "362bfdd9cdc88e7e5e1d21f775bbea72943f385f2f06909329a00f2b049d4e61"
+        },
+        {
+          "path": "var/onnx-om-matrix/koko/velocity_rewritten_repo.onnx.weights",
+          "sha256": "34350751e31cb6d1685248b24c1c66950781cd0a31204fe35ec3dc4861b88851"
+        }
+      ],
+      "environment": {
+        "ATC_INPUT_FORMAT": "ND",
+        "ATC_PRECISION_MODE": "allow_fp32_to_fp16",
+        "ATC_HOST_ENV_OS": "linux",
+        "ATC_HOST_ENV_CPU": "aarch64"
+      },
+      "allow_unproven_shapes": false,
+      "feature_input": "x",
+      "source_url": "https://huggingface.co/mrfakename/koko-tts-ONNX/tree/5b0f7f58b00d0a03795f85b530239c0e676b34a6"
+    },
+    {
+      "id": "matcha-board-96",
+      "group": "matcha-estimator",
+      "exporter": "local-matcha-acoustic-split",
+      "revision": "sha256:fb84abbc75f5f9731be3926952941afd957689f69c882514c1e80311929d6cd6",
+      "model": "var/onnx-om-matrix/matcha-board/estimator_96_opt.onnx",
+      "input_shape": "mu:1,80,96;mask:1,1,96;state:1,80,96;time_embedding:1,160",
+      "primary_output": "velocity",
+      "assets": [
+        {
+          "path": "var/onnx-om-matrix/matcha-board/estimator_96_opt.onnx",
+          "sha256": "fb84abbc75f5f9731be3926952941afd957689f69c882514c1e80311929d6cd6"
+        }
+      ],
+      "environment": {
+        "ATC_INPUT_FORMAT": "ND",
+        "ATC_PRECISION_MODE": "allow_fp32_to_fp16",
+        "ATC_HOST_ENV_OS": "linux",
+        "ATC_HOST_ENV_CPU": "aarch64"
+      },
+      "allow_unproven_shapes": false,
+      "feature_input": "state"
+    },
+    {
+      "id": "matcha-board-512",
+      "group": "matcha-estimator",
+      "exporter": "local-matcha-acoustic-split",
+      "revision": "sha256:88d7051d8f9aa49a921c077990a24b0531d3b5fb2d16192786d7b7f91a26e9a2",
+      "model": "var/onnx-om-matrix/matcha-board/estimator_bucket_512_opt.onnx",
+      "input_shape": "mu:1,80,512;mask:1,1,512;state:1,80,512;time_embedding:1,160;extent:1,1,512",
+      "primary_output": "velocity",
+      "assets": [
+        {
+          "path": "var/onnx-om-matrix/matcha-board/estimator_bucket_512_opt.onnx",
+          "sha256": "88d7051d8f9aa49a921c077990a24b0531d3b5fb2d16192786d7b7f91a26e9a2"
+        }
+      ],
+      "environment": {
+        "ATC_INPUT_FORMAT": "ND",
+        "ATC_PRECISION_MODE": "allow_fp32_to_fp16",
+        "ATC_HOST_ENV_OS": "linux",
+        "ATC_HOST_ENV_CPU": "aarch64"
+      },
+      "allow_unproven_shapes": false,
+      "feature_input": "state"
+    },
+    {
+      "id": "matcha-board-1024",
+      "group": "matcha-estimator",
+      "exporter": "local-matcha-acoustic-split",
+      "revision": "sha256:59f4a1e177f2eee0b083bc0a8b10ff2f9a79087d840de2ca7800b2bb39edc377",
+      "model": "var/onnx-om-matrix/matcha-board/estimator_bucket_1024_opt.onnx",
+      "input_shape": "mu:1,80,1024;mask:1,1,1024;state:1,80,1024;time_embedding:1,160;extent:1,1,1024",
+      "primary_output": "velocity",
+      "assets": [
+        {
+          "path": "var/onnx-om-matrix/matcha-board/estimator_bucket_1024_opt.onnx",
+          "sha256": "59f4a1e177f2eee0b083bc0a8b10ff2f9a79087d840de2ca7800b2bb39edc377"
+        }
+      ],
+      "environment": {
+        "ATC_INPUT_FORMAT": "ND",
+        "ATC_PRECISION_MODE": "allow_fp32_to_fp16",
+        "ATC_HOST_ENV_OS": "linux",
+        "ATC_HOST_ENV_CPU": "aarch64"
+      },
+      "allow_unproven_shapes": false,
+      "feature_input": "state"
+    },
+    {
+      "id": "text-koko-128",
+      "group": "text-encoder",
+      "exporter": "mrfakename/koko-tts-ONNX",
+      "revision": "5b0f7f58b00d0a03795f85b530239c0e676b34a6",
+      "model": "var/onnx-om-matrix/koko/text_encoder.onnx",
+      "input_shape": "input_ids:1,128;spk_id:1",
+      "primary_output": "mu_tok",
+      "assets": [
+        {
+          "path": "var/onnx-om-matrix/koko/text_encoder.onnx",
+          "sha256": "70921e86d496ca0fdaed2d8c141361a85e471909ba99c10532db98b04d2c0166",
+          "url": "https://huggingface.co/mrfakename/koko-tts-ONNX/resolve/5b0f7f58b00d0a03795f85b530239c0e676b34a6/onnx/text_encoder.onnx"
+        }
+      ],
+      "environment": {
+        "ATC_INPUT_FORMAT": "ND",
+        "ATC_PRECISION_MODE": "allow_fp32_to_fp16",
+        "ATC_HOST_ENV_OS": "linux",
+        "ATC_HOST_ENV_CPU": "aarch64"
+      },
+      "allow_unproven_shapes": true,
+      "token_input": "input_ids",
+      "source_url": "https://huggingface.co/mrfakename/koko-tts-ONNX/blob/5b0f7f58b00d0a03795f85b530239c0e676b34a6/onnx/text_encoder.onnx"
+    },
+    {
+      "id": "text-minilm-128",
+      "group": "text-encoder",
+      "exporter": "onnx-models/all-MiniLM-L6-v2-onnx",
+      "revision": "75251058ddd779e3a744f87fdf63fb39681aec16",
+      "model": "var/onnx-om-matrix/minilm/model.onnx",
+      "input_shape": "input_ids:1,128;attention_mask:1,128;token_type_ids:1,128",
+      "primary_output": "token_embeddings",
+      "assets": [
+        {
+          "path": "var/onnx-om-matrix/minilm/model.onnx",
+          "sha256": "994a58868f7abacacbf2192aa0aae8f56da8c4505dbde2740c861b24426ede6b",
+          "url": "https://huggingface.co/onnx-models/all-MiniLM-L6-v2-onnx/resolve/75251058ddd779e3a744f87fdf63fb39681aec16/model.onnx"
+        }
+      ],
+      "environment": {
+        "ATC_INPUT_FORMAT": "ND",
+        "ATC_PRECISION_MODE": "allow_fp32_to_fp16",
+        "ATC_HOST_ENV_OS": "linux",
+        "ATC_HOST_ENV_CPU": "aarch64"
+      },
+      "allow_unproven_shapes": true,
+      "token_input": "input_ids",
+      "source_url": "https://huggingface.co/onnx-models/all-MiniLM-L6-v2-onnx/blob/75251058ddd779e3a744f87fdf63fb39681aec16/model.onnx"
+    },
+    {
+      "id": "hifigan-arabic-16",
+      "group": "hifigan",
+      "exporter": "nipponjo/tts-arabic-onnx",
+      "revision": "ab2743a274e5efbca8c2863dbe303ec18ee6593b",
+      "model": "var/onnx-om-matrix/arabic/hifigan.onnx",
+      "input_shape": "input:1,80,16",
+      "primary_output": "output",
+      "assets": [
+        {
+          "path": "var/onnx-om-matrix/arabic/hifigan.onnx",
+          "sha256": "da4ffa779d6cb615f00448cfcab8ee3cc1222bd9b907a8d1d774698702b36ac6",
+          "url": "https://huggingface.co/nipponjo/tts-arabic-onnx/resolve/ab2743a274e5efbca8c2863dbe303ec18ee6593b/hifigan.onnx"
+        }
+      ],
+      "environment": {
+        "ATC_INPUT_FORMAT": "ND",
+        "ATC_PRECISION_MODE": "allow_fp32_to_fp16",
+        "ATC_HOST_ENV_OS": "linux",
+        "ATC_HOST_ENV_CPU": "aarch64"
+      },
+      "allow_unproven_shapes": false,
+      "feature_input": "input",
+      "source_url": "https://huggingface.co/nipponjo/tts-arabic-onnx/blob/ab2743a274e5efbca8c2863dbe303ec18ee6593b/hifigan.onnx"
+    },
+    {
+      "id": "hifigan-soohyunn-128",
+      "group": "hifigan",
+      "exporter": "soohyunn/hifi-GAN",
+      "revision": "76ec53b4fe9c0cb4fd5140d135d4eeb0b67fd3a0",
+      "model": "var/onnx-om-trials/downloads/hifigan.onnx",
+      "input_shape": "input:1,80,128",
+      "primary_output": "output",
+      "assets": [
+        {
+          "path": "var/onnx-om-trials/downloads/hifigan.onnx",
+          "sha256": "b36be9f4b23132bafb015bf8c70519c38a3f4b2b04b94911b3bbf59b4eb6ea51",
+          "url": "https://huggingface.co/soohyunn/hifi-GAN/resolve/76ec53b4fe9c0cb4fd5140d135d4eeb0b67fd3a0/hifigan.onnx"
+        }
+      ],
+      "environment": {
+        "ATC_INPUT_FORMAT": "ND",
+        "ATC_PRECISION_MODE": "allow_fp32_to_fp16",
+        "SOC_VERSION": "Ascend310B1",
+        "ATC_HOST_ENV_OS": "linux",
+        "ATC_HOST_ENV_CPU": "aarch64"
+      },
+      "allow_unproven_shapes": false,
+      "feature_input": "input",
+      "source_url": "https://huggingface.co/soohyunn/hifi-GAN/blob/76ec53b4fe9c0cb4fd5140d135d4eeb0b67fd3a0/hifigan.onnx"
+    },
+    {
+      "id": "hifigan-sopho-128",
+      "group": "hifigan",
+      "exporter": "Sopho-HiFiGAN-CSMSC",
+      "revision": "sha256:a7fb24709f1a211f9f9ba16db59371f362a91dbd928c52116b8ab05d56b7c8f6",
+      "model": "var/onnx-om-matrix/sopho/hifigan_csmsc_wrapped_repo.onnx",
+      "input_shape": "mel:1,80,128",
+      "primary_output": "waveform",
+      "assets": [
+        {
+          "path": "var/onnx-om-matrix/sopho/hifigan_csmsc_wrapped_repo.onnx",
+          "sha256": "a7fb24709f1a211f9f9ba16db59371f362a91dbd928c52116b8ab05d56b7c8f6"
+        }
+      ],
+      "environment": {
+        "ATC_INPUT_FORMAT": "ND",
+        "ATC_PRECISION_MODE": "allow_fp32_to_fp16",
+        "ATC_HOST_ENV_OS": "linux",
+        "ATC_HOST_ENV_CPU": "aarch64"
+      },
+      "allow_unproven_shapes": false,
+      "feature_input": "mel",
+      "source_url": "https://huggingface.co/Sopho/sopho-poetry-tts/tree/baf26a5416a47d08c04f4d7378726ff39c84037f"
+    },
+    {
+      "id": "vocos-jmuse-256",
+      "group": "vocos",
+      "exporter": "local-vocos-16khz",
+      "revision": "sha256:b599142a1fb8ff03de3e84ac35ff537c619e56f4267a6fe894851a42844acf9e",
+      "model": "phase3-code/jmuse-fusion/matcha_tts_zh_en_20251010/vocos-16khz-univ.onnx",
+      "input_shape": "mels:1,80,256",
+      "primary_output": "mag",
+      "assets": [
+        {
+          "path": "phase3-code/jmuse-fusion/matcha_tts_zh_en_20251010/vocos-16khz-univ.onnx",
+          "sha256": "b599142a1fb8ff03de3e84ac35ff537c619e56f4267a6fe894851a42844acf9e"
+        }
+      ],
+      "environment": {
+        "ATC_INPUT_FORMAT": "ND",
+        "ATC_PRECISION_MODE": "allow_fp32_to_fp16",
+        "SOC_VERSION": "Ascend310B1",
+        "ATC_HOST_ENV_OS": "linux",
+        "ATC_HOST_ENV_CPU": "aarch64"
+      },
+      "allow_unproven_shapes": false,
+      "feature_input": "mels"
+    },
+    {
+      "id": "vocos-catalan-256",
+      "group": "vocos",
+      "exporter": "projecte-aina/alvocat-vocos-22khz",
+      "revision": "e6dacbc6af1423a5119483b2267451222b8d0261",
+      "model": "var/onnx-om-matrix/catalan/mel_spec_22khz_cat.onnx",
+      "input_shape": "mels:1,80,256",
+      "primary_output": "mag",
+      "assets": [
+        {
+          "path": "var/onnx-om-matrix/catalan/mel_spec_22khz_cat.onnx",
+          "sha256": "8ab0744d7d49601ed8ad9be2927fcc99fb359cc90fe28bc9535c0484b3621de3",
+          "url": "https://huggingface.co/projecte-aina/alvocat-vocos-22khz/resolve/e6dacbc6af1423a5119483b2267451222b8d0261/mel_spec_22khz_cat.onnx"
+        }
+      ],
+      "environment": {
+        "ATC_INPUT_FORMAT": "ND",
+        "ATC_PRECISION_MODE": "allow_fp32_to_fp16",
+        "ATC_HOST_ENV_OS": "linux",
+        "ATC_HOST_ENV_CPU": "aarch64"
+      },
+      "allow_unproven_shapes": false,
+      "feature_input": "mels",
+      "source_url": "https://huggingface.co/projecte-aina/alvocat-vocos-22khz/blob/e6dacbc6af1423a5119483b2267451222b8d0261/mel_spec_22khz_cat.onnx"
+    }
+  ]
+}

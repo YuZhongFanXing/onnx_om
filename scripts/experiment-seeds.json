@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "excluded_sha256": [
+    "2e1f0ff2020b83c0b9ceb9ff01083c178f7c7683c6b673f1ba3ab42443f9f1b5",
+    "42f91bbbc2406c307c48f581824b7ee00d70c6fc3fee5322f91b3a821d5079f7",
+    "c7d5e06668ad9819df11c49a26dc97852f8b02e4b09ea7830e256e9a79436edf",
+    "05cb6a1b8b4716115151a624e945a769bbeb97439bc96fb159fcb11363c8e65b",
+    "0fb647bed5347375c4be3fde363857f04ad4ebe751bea475f36cee196fdbdb1a",
+    "0e30fbb72fd80e0b757ca7931a889a698887cefb1f7ed92deecbc3c28a4f2c55"
+  ],
+  "cases": [
+    {"id": "ctc-aurora", "group": "ctc", "split": "development", "repo": "mrfakename/AuroraASR-1M-ONNX", "path": "model.onnx"},
+    {"id": "ctc-wenetspeech-yue", "group": "ctc", "split": "development", "repo": "jackuh02/WenetSpeech-Yue-ASR-ONNX", "path": "u2pp-conformer-yue/model.onnx"},
+    {"id": "ctc-espeak", "group": "ctc", "split": "development", "repo": "sadda-speech/wav2vec2-espeak-ctc", "path": "model.onnx"},
+    {"id": "ctc-mms-fa", "group": "ctc", "split": "holdout", "repo": "toc3/mms-fa-onnx", "path": "model.onnx"},
+    {"id": "ctc-omniasr-300m", "group": "ctc", "split": "holdout", "repo": "contala/omniasr-ctc-300m-onnx", "path": "model.onnx"},
+
+    {"id": "parallel-optispeech-bookbot", "group": "parallel-acoustic", "split": "development", "repo": "OpenVoiceOS/phoonnx-optispeech", "path": "bookbot__OptiSpeech-ConvNext-TTS-es-CO-Marcia-v1/model.onnx"},
+    {"id": "parallel-optispeech-convnext", "group": "parallel-acoustic", "split": "development", "repo": "OpenVoiceOS/phoonnx-optispeech", "path": "mush42__optispeech-convnext-en-us-emily/model.onnx"},
+    {"id": "parallel-optispeech-emily", "group": "parallel-acoustic", "split": "development", "repo": "OpenVoiceOS/phoonnx-optispeech", "path": "mush42__optispeech-lightspeech-en-us-emily/model.onnx"},
+    {"id": "parallel-optispeech-mike", "group": "parallel-acoustic", "split": "holdout", "repo": "OpenVoiceOS/phoonnx-optispeech", "path": "mush42__optispeech-lightspeech-en-us-mike/model.onnx"},
+    {"id": "parallel-clarvia", "group": "parallel-acoustic", "split": "holdout", "repo": "wite-tech/clarvia-tts-tiny", "path": "onnx/model.onnx"},
+
+    {"id": "flow-matcha-female-1", "group": "flow-estimator", "split": "development", "repo": "machinekind/Matcha-TTS-PL", "path": "onnx/female_voxcpm_1/matcha_pl_t2.onnx"},
+    {"id": "flow-matcha-female-2", "group": "flow-estimator", "split": "development", "repo": "machinekind/Matcha-TTS-PL", "path": "onnx/female_voxcpm_2/matcha_pl_t2.onnx"},
+    {"id": "flow-matcha-female-3", "group": "flow-estimator", "split": "development", "repo": "machinekind/Matcha-TTS-PL", "path": "onnx/female_voxcpm_3/matcha_pl_t2.onnx"},
+    {"id": "flow-matcha-male-2", "group": "flow-estimator", "split": "holdout", "repo": "machinekind/Matcha-TTS-PL", "path": "onnx/male_voxcpm_2/matcha_pl_t2.onnx"},
+    {"id": "flow-matcha-male-3", "group": "flow-estimator", "split": "holdout", "repo": "machinekind/Matcha-TTS-PL", "path": "onnx/male_voxcpm_3/matcha_pl_t2.onnx"},
+
+    {"id": "gan-belarusian", "group": "hifigan", "split": "development", "repo": "OpenVoiceOS/phoonnx-vocoders", "path": "be-common-voice-hifigan/model.onnx"},
+    {"id": "gan-turkish", "group": "hifigan", "split": "development", "repo": "OpenVoiceOS/phoonnx-vocoders", "path": "tr-common-voice-hifigan/model.onnx"},
+    {"id": "gan-melgan-english", "group": "hifigan", "split": "development", "repo": "OpenVoiceOS/phoonnx-vocoders", "path": "en-ljspeech-multiband-melgan/model.onnx"},
+    {"id": "gan-melgan-ukrainian", "group": "hifigan", "split": "holdout", "repo": "OpenVoiceOS/phoonnx-vocoders", "path": "uk-mai-multiband-melgan/model.onnx"},
+    {"id": "gan-larynx-vctk", "group": "hifigan", "split": "holdout", "repo": "OpenVoiceOS/phoonnx-vocoders", "path": "larynx-hifigan-vctk-small/model.onnx"},
+
+    {"id": "vocos-arabic", "group": "vocos", "split": "development", "repo": "OpenVoiceOS/phoonnx-vocoders", "path": "tts-arabic-vocos/model.onnx"},
+    {"id": "vocos-koko-fp16", "group": "vocos", "split": "development", "repo": "mrfakename/koko-tts-ONNX", "path": "onnx/vocoder_fp16.onnx"},
+    {"id": "vocos-wetdog-24k", "group": "vocos", "split": "development", "repo": "wetdog/vocos-mel-24khz-onnx", "path": "mel_spec_24khz.onnx"},
+    {"id": "vocos-f5-decode", "group": "vocos", "split": "holdout", "repo": "OpenVoiceOS/phoonnx-f5tts", "path": "f5tts-v1-base/F5_Decode.onnx"},
+    {"id": "vocos-tw-asante-decode", "group": "vocos", "split": "holdout", "repo": "OpenVoiceOS/phoonnx-f5tts", "path": "tw-asante-openbible/F5_Decode.onnx"},
+
+    {"id": "text-e5-small", "group": "text-encoder", "split": "development", "repo": "intfloat/e5-small-v2", "path": "model.onnx"},
+    {"id": "text-bge-small", "group": "text-encoder", "split": "development", "repo": "BAAI/bge-small-en-v1.5", "path": "onnx/model.onnx"},
+    {"id": "text-redhat-bge-sparse", "group": "text-encoder", "split": "development", "repo": "RedHatAI/bge-small-en-v1.5-sparse", "path": "model.onnx"},
+    {"id": "text-multilingual-minilm", "group": "text-encoder", "split": "holdout", "repo": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2", "path": "onnx/model.onnx"},
+    {"id": "text-multilingual-e5-small", "group": "text-encoder", "split": "holdout", "repo": "intfloat/multilingual-e5-small", "path": "onnx/model.onnx"}
+  ]
+}

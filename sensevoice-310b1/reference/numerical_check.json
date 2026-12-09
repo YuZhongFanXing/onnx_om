@@ -1,0 +1,11 @@
+{
+  "valid_logits_shape": [
+    1,
+    87,
+    25055
+  ],
+  "finite": true,
+  "cosine": 0.9999914765357971,
+  "argmax_frame_agreement": 1.0,
+  "max_abs_difference": 0.028657913208007812
+}
